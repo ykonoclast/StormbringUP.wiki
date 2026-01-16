@@ -1,0 +1,18 @@
+-   Une nouvelle forme de magie (enfin presque) : la magie manuscrite, qui permet d'employer des parchemins et grimoires pour lancer des sorts sans connaître les runes (et leur quintillion d'XP à dépenser) mais avec des limitations. Cela permet de donner des sorts en récompense ou en loot sans pour autant être obligé de filer des runes (encore une fois normalement assez chères...) et permet même à des non-mages (sous certaines conditions, notamment d'être un boef en occultisme, est-ce encore être non-mage si on est occultiste et qu'on lance des sorts?) de faire un peu de magie.
+-   La magie des arcanes (celle de base du UP) est intégrée avec comment la faire interragir avec les règles de Stormbring'UP (ça commence à faire vraiment plein de magies).
+-   La magie des rêves est complétée par plus de règles précises sur ses éléments auparavant plus évasifs et que RP.
+-   Beaucoup de nouveaux sortilèges en exemple, dont de nouveaux utilisant la nouvelle magie manuscrite pour n'exister que sous forme de vieux tomes et parchemins oubliés dont les runes sont inconnues (permet d'introduire des rituels très chelous et intéressants en faisant abstraction des runes).
+    
+-   Une bonne partie des dons (notamment les durées de cooldown), des enchantements et des runes ont été modifiées, parfois en profondeur (Contresort notamment).
+-   Il y a un certain nombre de dons de la Loi en plus.
+-   Les pouvoirs des entités (élémentaires et démons surtout) sont complètement revus et, dans le cas des démons, voient arriver de nombreuses nouvelles options.
+-   Apparition de petites règles pour invoquer les créatures planaires comme dans la saga (où on les appelle souvent, plus souvent d'ailleurs que les démons).
+-   Un petit nombre de runes, mais à haute valeur ajoutée font leur apparition (Créature planaire, Creuset et Réfutation).
+-   Les enchantements de la Loi sont revus de fond en comble, la démonologie est un peu mise à jour.
+-   Quelques petites règles aidant bien : sacrifices pour avoir des points d'âmes (du sang et des âmes!), imprégnation via un démon ou un creuset d'âme pour faire des objets magiques permanents (et parce qu'il faut toujours plus de démonologie dans Elric après tout), 
+-   De nouveaux cultes pour donner de l'amour aux dieux élémentaires.
+-   Un système de fumble amusant pour les invocations risquées (nécromancie et démons surtout ; "le sorcier est projeté dans la matière du Chaos", idéal pour détendre l'ambiance).
+-   Un peu d'assouplissement des pactes (on peut le faire avec des entités puissantes comme des démons majeurs, pas juste des divinités).
+-   Une règle optionnelle pour utiliser en jeu la barrière de la loi.
+-   Quelques tendances de plus.
+-   Peuple souverain, après des années de grondement je t'ai entendu, les polices des tables de la fiche sont maintenant plus lisibles.
